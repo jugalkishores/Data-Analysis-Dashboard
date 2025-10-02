@@ -16,7 +16,6 @@ The goal was to transform raw data into meaningful insights through data cleanin
 - Which sales channel contributed the maximum share of sales?
 - What are the top-selling product categories?
 - What percentage of orders were successfully delivered?
-- <a href="https://github.com/jugalkishores/Data-Analysis-Dashboard/blob/main/Vrinda%20Store%20Excel%20Dashboard.png">View Dashboard</a>
 
 ## Process
 - Verified data for missing values and anomalies, and corrected them.
