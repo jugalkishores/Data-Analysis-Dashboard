@@ -37,3 +37,7 @@ The goal was to transform raw data into meaningful insights through data cleanin
 - Focus marketing campaigns on women aged 30–49 in top states (Maharashtra, Karnataka, Uttar Pradesh).
 - Leverage Amazon and Flipkart for greater reach, while continuing to optimize other channels.
 - Introduce targeted promotions in high-demand product categories to maximize conversions.
+
+## Tools Used
+Microsoft Excel (Pivot Tables, Charts, Slicers, Dashboard Design).
+  
